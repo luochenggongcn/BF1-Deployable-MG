@@ -124,6 +124,7 @@ A：会拿就会放。用 BF1BOT 的话建议在它的设置里禁止机器人�
 - 游戏里只有两种迫击炮装备：空爆（`U_Mortar`）和高爆（`U_Mortar_HE`）。本做法 **占用高爆迫击炮**，空爆迫击炮保持原样。
 - **不能新增解锁项**：部署界面的名称和图标来自离线后端的物品目录，新 ID 不会显示，甚至会让菜单崩溃，只能借用已有装备。
 - 换成 **FK96 野战炮** 只改字段和跑 Complete Bundles 还不够，要再手动补 6 个动画资源，做法见 [BF1-Deployable-FK96](https://github.com/luochenggongcn/BF1-Deployable-FK96)。
+- 换成 **BL 9.2 攻城炮** 要补 1 个动画资源，而且只能在本来就有 BL9 的地图上用，做法见 [BF1-Deployable-BL9](https://github.com/luochenggongcn/BF1-Deployable-BL9)。
 
 ## 致谢与许可
 

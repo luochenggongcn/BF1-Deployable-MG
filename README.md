@@ -127,7 +127,7 @@ A：会拿就会放。用 BF1BOT 的话建议在它的设置里禁止机器人�
 
 ## 致谢与许可
 
-- B站 UP 主 **bili_19547018715**
+- B站 UP 主 [**bili_19547018715**](https://www.bilibili.com/video/BV1GQ1yzLEXg)
 - [Frosty Toolsuite](https://github.com/CadeEvs/FrostyToolsuite)
 - Mophead 的 Bundle Manager 插件
 - FrostyMcpPlugin
